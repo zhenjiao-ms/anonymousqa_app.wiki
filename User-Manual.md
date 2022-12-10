@@ -1,11 +1,13 @@
 # Anonymous Q&A Bot
 The Anonymous Q&A Bot is a Teams Bot that can auto send the notifications to all the team members when there is a new question submitted, and you can like the question or submit a new question by clicking the corresponding buttons in the card.
 
-![image](https://user-images.githubusercontent.com/14193223/206852798-aa0d4da3-8bde-4f42-9ca2-f908dae6b978.png)
+![image](https://user-images.githubusercontent.com/14193223/206853737-ed44700f-1e92-4c23-869a-ed8540dec3e3.png)
+
 ## How to view all the submitted questions
 Send 'list' to the Bot
 
-![image](https://user-images.githubusercontent.com/14193223/206853080-5195daf3-acf5-4e18-aa33-17789bd01834.png)
+![image](https://user-images.githubusercontent.com/14193223/206853649-0bf07a60-0a16-4832-ae76-1e62c29aa29e.png)
+
 ## How can I mute the Bot when I am working on something else
 Click the '...' at the right of the Bot name from the chat list, then click "mute". After doing that, the Bot will still send messages to you, but you will not get the notifications each time, so you can look at the messages later.
 
